@@ -1,0 +1,51 @@
+:root{
+  --pine:#0d3b2e; --pine2:#12503d; --cream:#fff8ec; --paper:#fffdf7;
+  --red:#c0392b; --gold:#e8a33d; --ink:#1d2420; --muted:#5c6a62;
+  --go:#1e7d46; --caution:#b7791f; --skip:#b03a2e;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--ink)}
+.sweater-band{height:26px;background:
+  repeating-linear-gradient(45deg,var(--red) 0 14px,var(--cream) 14px 20px,var(--pine) 20px 34px,var(--gold) 34px 40px)}
+main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+header{display:flex;gap:14px;align-items:flex-start;margin:10px 0 18px}
+.mark{font-size:44px;line-height:1}
+h1{margin:0;font-size:34px;letter-spacing:.5px;color:var(--pine)}
+.tag{margin:6px 0 0;color:var(--muted);font-size:16px;line-height:1.45}
+h2{margin:0 0 12px;font-size:20px;color:var(--pine)}
+.card{background:var(--paper);border:2px solid var(--pine);border-radius:14px;
+  padding:18px;margin:0 0 16px;box-shadow:4px 4px 0 rgba(13,59,46,.18)}
+label{font-weight:bold;display:block;margin-bottom:8px}
+textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:1.5px solid #b9c4bc;
+  border-radius:10px;background:#fff;resize:vertical}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}
+button{font:inherit;font-weight:bold;background:var(--pine);color:var(--cream);
+  border:0;border-radius:999px;padding:11px 22px;cursor:pointer;white-space:nowrap;line-height:1.2;flex:0 0 auto}
+button:hover{background:var(--pine2)}
+button.ghost{background:transparent;color:var(--pine);border:1.5px solid var(--pine)}
+#sweaterBtn{margin-left:auto;white-space:nowrap}
+#status{color:var(--muted);font-size:14px}
+.hidden{display:none}
+.verdict-row{display:flex;gap:16px;align-items:center}
+.verdict{font-size:30px;font-weight:bold;padding:10px 18px;border-radius:12px;color:#fff;background:var(--caution)}
+.verdict.GO{background:var(--go)} .verdict.SKIP{background:var(--skip)} .verdict.CAUTION{background:var(--caution)}
+.score{font-size:18px;font-weight:bold}
+.meta{color:var(--muted);font-size:14px}
+#findings{margin:12px 0;padding-left:20px;line-height:1.55}
+#findings .block{color:var(--skip)} #findings .warn{color:var(--caution)} #findings .good{color:var(--go)}
+.next{font-weight:bold}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.rules label{font-weight:normal;display:flex;gap:8px;align-items:center;margin:0}
+input[type=number],input[type=date]{font:inherit;padding:6px 8px;border:1.5px solid #b9c4bc;border-radius:8px}
+.ledger{list-style:none;margin:0;padding:0}
+.ledger li{padding:9px 0;border-bottom:1px dashed #cfd8d0;font-size:15px}
+.ledger b.GO{color:var(--go)} .ledger b.SKIP{color:var(--skip)} .ledger b.CAUTION{color:var(--caution)}
+footer{color:var(--muted);font-size:14px;text-align:center;margin-top:8px}
+/* Ugliest Sweater mode: gloriously tacky on purpose */
+body.sweater{background:#7a1020}
+body.sweater .card{background:#fdf6d8;border:4px dashed #0a7a42;border-radius:0;box-shadow:8px 8px 0 #e8a33d}
+body.sweater h1{color:#ffd23f;text-shadow:2px 2px 0 #0a7a42}
+body.sweater .tag{color:#ffe9a8}
+body.sweater button{background:#c0392b}
+body.sweater .sweater-band{height:44px}
+@media (max-width:560px){h1{font-size:27px}.mark{font-size:34px}header{flex-wrap:wrap}}

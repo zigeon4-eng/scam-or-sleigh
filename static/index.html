@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scam-or-Sleigh — your offer-vetting elf</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="sweater-band" aria-hidden="true"></div>
+<main>
+  <header>
+    <div class="mark" aria-hidden="true">🎁</div>
+    <div>
+      <h1>Scam-or-Sleigh</h1>
+      <p class="tag">Your personal agent checks offers and reveals what is actually inside the box — against <em>your</em> rules, remembered on its own Sprite.</p>
+    </div>
+    <button id="sweaterBtn" class="ghost" type="button">Ugly sweater mode</button>
+  </header>
+
+  <section class="card">
+    <label for="offer">Paste an offer, hackathon, giveaway or “free money” post</label>
+    <textarea id="offer" rows="7" placeholder="e.g. $100,000 prizes EVERY MONTH. Get paid for making AI videos. Apply now for free…"></textarea>
+    <div class="row">
+      <button id="vetBtn" type="button">Check offer</button>
+      <button id="sampleBtn" class="ghost" type="button">Try sample</button>
+      <span id="status" role="status"></span>
+    </div>
+  </section>
+
+  <section id="result" class="card hidden" aria-live="polite">
+    <div class="verdict-row">
+      <div id="verdict" class="verdict">—</div>
+      <div>
+        <div id="scoreLine" class="score"></div>
+        <div id="metaLine" class="meta"></div>
+      </div>
+    </div>
+    <p id="explanation"></p>
+    <ul id="findings"></ul>
+    <p id="nextStep" class="next"></p>
+    <p id="viaLine" class="meta"></p>
+  </section>
+
+  <section class="card">
+    <h2>Your rules <span class="meta">(saved on the Sprite, survive sleep)</span></h2>
+    <div id="rules" class="rules"></div>
+    <div class="row">
+      <label>Target $ <input id="targetUsd" type="number" min="0" step="50"></label>
+      <label>by <input id="targetDate" type="date"></label>
+      <button id="saveRules" class="ghost" type="button">Save rules</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Ledger</h2>
+    <ul id="ledger" class="ledger"></ul>
+  </section>
+
+  <footer>
+    Built for Fly.io Hack-mas. Runs on a Sprite; reasoning goes through a
+    Sprites connector, so no API key ever enters this machine.
+  </footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
